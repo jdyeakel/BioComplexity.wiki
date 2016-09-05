@@ -1,2 +1,1 @@
-# Schedule of events  
-## 2016
+## Schedule of events 2016

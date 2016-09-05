@@ -5,3 +5,6 @@ BioComplexity Group
 
 - [[Home]]
 - [[Events]]
+- [[People]]
+- [[Research Groups]]
+
