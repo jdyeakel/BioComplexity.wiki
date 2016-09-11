@@ -8,3 +8,4 @@ BioComplexity Group
 - [[Courses]]
 - [[People]]
 - [[Research Groups]]
+- [[Resources]]
