@@ -1,5 +1,6 @@
 ## People affiliated with the BioComplexity Group  
 
+### Affiliated faculty @ UC Merced
 - [David Ardell (MCB)](http://davidardell.org)     
 - [Ramesh Balasubramaniam (COGS)](http://www.rameshlab.com)   
 - [Rick Dale (COGS)](http://cognaction.org/rick/)  
@@ -10,3 +11,12 @@
 - [Mark Sistrom (LES)](https://sistromlab.wordpress.com)  
 - [Paul Smaldino (COGS)](http://smaldino.com/wp/)  
 - [Justin Yeakel (LES)](http://jdyeakel.github.io)
+
+### Postdoctoral researchers
+- Jean Philippe Gibert (Yeakel Lab)  
+
+### Graduate researchers
+- Taran Rallings (Yeakel Lab)  
+- Ritwika VPS (Gopinathan Lab & Yeakel Lab)
+
+### Undergraduate students
