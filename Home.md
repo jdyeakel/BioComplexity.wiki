@@ -4,3 +4,4 @@ Welcome to the BioComplexity wiki! This site is meant to enable communication be
 - [[Courses]]
 - [[People]]  
 - [[Research Groups]]
+- [[Resources]]
