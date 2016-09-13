@@ -7,4 +7,4 @@ BioComplexity Group
 - [[People]]
 - [[Research Groups]]
 - [[Resources]]
-- [Mailing List](http://lists.ucmerced.edu/mailman/listinfo/biocomplexity)
+- [ListServ](http://lists.ucmerced.edu/mailman/listinfo/biocomplexity)
