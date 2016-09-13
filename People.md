@@ -20,3 +20,5 @@
 - Ritwika VPS (Gopinathan Lab & Yeakel Lab)
 
 ### Undergraduate students
+- Harrison Duran (Yeakel Lab)  
+
